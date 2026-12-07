@@ -22,12 +22,12 @@ if __name__ == "__main__":
     ap.add_argument("--label", default="")
     a = ap.parse_args()
     stage = ev.parse_run(a.run)[0]
-    spec = ev.load_specs(stage, "test")[a.episode]
+    spec = ev.load_specs(stage, "test", ev.env_config_of(a.run))[a.episode]
     for mode in ("det", "stoch"):
         row, frames, polys = mg.record(a.run, a.k, spec, explore=(mode == "stoch"))
         what = "deterministic (mean action)" if mode == "det" else "sampled actions"
         title = f"{a.label or a.run} | test ep {a.episode}, {what} -> {row['outcome'].upper().replace('_', ' ')}"
-        imgs = mg.add_legend(mg.old.render_frames(frames, polys, title), mg.LEGEND)
+        imgs = mg.add_legend(mg.old.render_frames(frames, polys, title), mg.legend(spec, ev.env_config_of(a.run)))
         sub = list(imgs[::2]) + ([imgs[-1]] if (len(imgs) - 1) % 2 else [])
         path = os.path.join(HERE, "media", "gifs", f"{a.run}_{a.k}k_ep{a.episode}_{mode}.gif")
         mg.old.save_gif(path, sub, fps=10)

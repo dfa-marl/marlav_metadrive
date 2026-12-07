@@ -18,6 +18,15 @@ import evaluate_dw as old  # noqa: E402  (renderer only: snapshot, render_frames
 LEGEND = "blue = ego (policy)   orange = target   grey = other car (OT: slow blocker)   red box = goal (10 m behind target)"
 
 
+def legend(spec, env_config):
+    """LEGEND with the goal box named after this episode's goal (the historical text for the historical task)."""
+    if env_config.get("dw_geometry", "legacy") == "legacy":
+        return LEGEND
+    where = dict(FRONT="20 m ahead of", BACK="15 m behind", LEFT="in the lane left of", RIGHT="in the lane right of")
+    goal = spec["goal_type"]
+    return LEGEND.replace("10 m behind target", f"{goal}: {where[goal]} target")
+
+
 def lane_polys(env):
     polys = []
     g = env.current_map.road_network.graph
@@ -73,7 +82,7 @@ if __name__ == "__main__":
         run, k = sel[chain].get("best_run", chain), sel[chain]["best_k"]
         res = ev.load("test", run, k, "det")
         stage = res["env_config"]["stage"]
-        specs = {s["episode"]: s for s in ev.load_specs(stage, "test")}
+        specs = {s["episode"]: s for s in ev.load_specs(stage, "test", res["env_config"])}
         picks = {}
         for r in res["episodes"]:
             key = "success" if r["outcome"] == "success" else "failure"
@@ -86,7 +95,7 @@ if __name__ == "__main__":
             lane_txt = "same lane" if row["same_lane"] else "other lane"
             title = (f"{labels.get(chain, labels.get(run, run))} | test ep {row['episode']} ({lane_txt}, target {row['target_kmh']:.0f} km/h)"
                      f" -> {row['outcome'].upper().replace('_', ' ')}")
-            imgs = add_legend(old.render_frames(frames, polys, title), LEGEND)
+            imgs = add_legend(old.render_frames(frames, polys, title), legend(specs[r["episode"]], res["env_config"]))
             path = os.path.join(out_dir, f"{run}_{key}.gif")
             sub = list(imgs[::2]) + ([imgs[-1]] if (len(imgs) - 1) % 2 else [])  # 2x speed, keep the final frame
             old.save_gif(path, sub, fps=10)

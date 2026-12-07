@@ -1,0 +1,4123 @@
+{
+ "run": "HW_H_cap0.5_mdreward_ppohighway_random-gshared-oshared-sshared_s0",
+ "k": 250,
+ "mode": "det",
+ "set": "validation",
+ "env_config": {
+  "stage": "HW",
+  "method": "H",
+  "dw_goal": "random",
+  "dw_geometry": "shared",
+  "dw_obs": "shared",
+  "dw_success": "shared",
+  "dw_target_lane": "stage"
+ },
+ "summary": {
+  "episodes": 100,
+  "success": 16,
+  "crash_vehicle": 20,
+  "off_road": 0,
+  "goal_invalid": 0,
+  "route_end": 0,
+  "timeout": 64,
+  "success_same_lane": "6/42",
+  "success_other_lane": "10/58",
+  "mean_reward": -51.99155999999999,
+  "entered_region": 82,
+  "reached_goal_lane": 94,
+  "episodes_overshoot": 82,
+  "episodes_passed_target": 80,
+  "never_all_checks": 75,
+  "crash_with": {
+   "target": 20,
+   "blocker": 0,
+   "traffic": 0
+  },
+  "near_ticks": 2527,
+  "near_fail_share": {
+   "along": 0.0,
+   "lane": 0.385,
+   "heading": 0.0,
+   "speed": 0.82
+  },
+  "median_std_steer_throttle": [
+   0.325,
+   0.378
+  ],
+  "mean_success_time_s": 9.08,
+  "runtime_error": 0,
+  "per_goal": {
+   "FRONT": {
+    "episodes": 25,
+    "success": 11,
+    "crash_vehicle": 2,
+    "off_road": 0,
+    "goal_invalid": 0,
+    "route_end": 0,
+    "timeout": 12,
+    "runtime_error": 0,
+    "max_valid_hold_ticks": 5,
+    "mean_longest_hold_ticks": 2.68,
+    "mean_abs_final_error": {
+     "along_m": 9.624,
+     "across_m": 1.418,
+     "speed_ms": 0.986
+    }
+   },
+   "BACK": {
+    "episodes": 25,
+    "success": 0,
+    "crash_vehicle": 18,
+    "off_road": 0,
+    "goal_invalid": 0,
+    "route_end": 0,
+    "timeout": 7,
+    "runtime_error": 0,
+    "max_valid_hold_ticks": 0,
+    "mean_longest_hold_ticks": 0.0,
+    "mean_abs_final_error": {
+     "along_m": 16.835,
+     "across_m": 1.313,
+     "speed_ms": 0.695
+    }
+   },
+   "LEFT": {
+    "episodes": 25,
+    "success": 5,
+    "crash_vehicle": 0,
+    "off_road": 0,
+    "goal_invalid": 0,
+    "route_end": 0,
+    "timeout": 20,
+    "runtime_error": 0,
+    "max_valid_hold_ticks": 5,
+    "mean_longest_hold_ticks": 1.64,
+    "mean_abs_final_error": {
+     "along_m": 19.796,
+     "across_m": 1.002,
+     "speed_ms": 1.079
+    }
+   },
+   "RIGHT": {
+    "episodes": 25,
+    "success": 0,
+    "crash_vehicle": 0,
+    "off_road": 0,
+    "goal_invalid": 0,
+    "route_end": 0,
+    "timeout": 25,
+    "runtime_error": 0,
+    "max_valid_hold_ticks": 0,
+    "mean_longest_hold_ticks": 0.0,
+    "mean_abs_final_error": {
+     "along_m": 37.241,
+     "across_m": 0.907,
+     "speed_ms": 1.408
+    }
+   }
+  }
+ },
+ "episodes": [
+  {
+   "episode": 0,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 56.73,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -16.353,
+    -1.922,
+    0.832
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -100.44,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.7694660725394193,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 189,
+   "passed_target_ticks": 241,
+   "longest_hold": 4,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 32,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 21
+   },
+   "median_std": [
+    0.33784474048939594,
+    0.39307300422494035
+   ]
+  },
+  {
+   "episode": 1,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 51.29,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.492,
+    0.827,
+    -0.168
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 15.089,
+   "steps": 66,
+   "success_tick": null,
+   "min_dist": 1.381358510097094,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 22,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.3027774706915027,
+    0.3498115769981604
+   ]
+  },
+  {
+   "episode": 2,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.76,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -23.157,
+    0.852,
+    0.915
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -207.832,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4408078399422564,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 215,
+   "passed_target_ticks": 231,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 27,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.33415855984070575,
+    0.3895071147392115
+   ]
+  },
+  {
+   "episode": 3,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 55.88,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -37.663,
+    1.056,
+    1.479
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -280.502,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.902989586637461,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 234,
+   "passed_target_ticks": 244,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32502458401672785,
+    0.36985102986449536
+   ]
+  },
+  {
+   "episode": 4,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.67,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -11.255,
+    1.803,
+    0.45
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -40.53,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.5050322788818242,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 162,
+   "passed_target_ticks": 246,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 61,
+   "near_fails": {
+    "along": 0,
+    "lane": 61,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.33656831004888044,
+    0.3928263728043563
+   ]
+  },
+  {
+   "episode": 5,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.9,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.455,
+    0.84,
+    2.046
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 24.015,
+   "steps": 67,
+   "success_tick": null,
+   "min_dist": 1.3637479709133697,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 20,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.30279845999221205,
+    0.3525822294693035
+   ]
+  },
+  {
+   "episode": 6,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 50.23,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -21.863,
+    0.859,
+    0.826
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -200.27,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4466680589724354,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 217,
+   "passed_target_ticks": 235,
+   "longest_hold": 1,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 29,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 28
+   },
+   "median_std": [
+    0.33418039001858196,
+    0.3884366277799395
+   ]
+  },
+  {
+   "episode": 7,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.6,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -36.985,
+    1.064,
+    1.445
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -276.017,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9008355732291515,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 235,
+   "passed_target_ticks": 245,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32501309601343265,
+    0.3694024142388097
+   ]
+  },
+  {
+   "episode": 8,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.37,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -2.195,
+    -1.754,
+    1.371
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 473.077,
+   "steps": 87,
+   "success_tick": 87,
+   "min_dist": 1.7378192347141004,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 41,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 22,
+   "near_fails": {
+    "along": 0,
+    "lane": 8,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.3290567473492225,
+    0.40036581848535246
+   ]
+  },
+  {
+   "episode": 9,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.05,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.499,
+    0.838,
+    -0.2
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 25.84,
+   "steps": 70,
+   "success_tick": null,
+   "min_dist": 1.4095938481471875,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 20,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.30270406476470685,
+    0.356182813670225
+   ]
+  },
+  {
+   "episode": 10,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 47.45,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -20.878,
+    -1.107,
+    0.781
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -183.782,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5251001629315142,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 217,
+   "passed_target_ticks": 237,
+   "longest_hold": 4,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.3344715888207029,
+    0.3849045048297281
+   ]
+  },
+  {
+   "episode": 11,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 46.45,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -32.714,
+    1.119,
+    1.222
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -244.348,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.8969124792895533,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 241,
+   "passed_target_ticks": 253,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3249228916546601,
+    0.36552626463628834
+   ]
+  },
+  {
+   "episode": 12,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 64.75,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -4.895,
+    0.347,
+    1.525
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 568.172,
+   "steps": 120,
+   "success_tick": 120,
+   "min_dist": 1.176800400900545,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 52,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 30,
+   "near_fails": {
+    "along": 0,
+    "lane": 1,
+    "heading": 0,
+    "speed": 25
+   },
+   "median_std": [
+    0.33146633340070875,
+    0.415856027704526
+   ]
+  },
+  {
+   "episode": 13,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 50.95,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -32.797,
+    2.378,
+    1.329
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -295.627,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.107942514270899,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 253,
+   "passed_target_ticks": 167,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 23,
+   "near_fails": {
+    "along": 0,
+    "lane": 23,
+    "heading": 0,
+    "speed": 23
+   },
+   "median_std": [
+    0.30941833848288336,
+    0.36068310292938355
+   ]
+  },
+  {
+   "episode": 14,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 62.94,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.089,
+    0.832,
+    1.1
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -224.537,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4621933998979382,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 207,
+   "passed_target_ticks": 221,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.3336454833094278,
+    0.39425750576002344
+   ]
+  },
+  {
+   "episode": 15,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 57.68,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -38.618,
+    1.043,
+    1.527
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -286.27,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.8898017896511308,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 232,
+   "passed_target_ticks": 242,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32503955988651156,
+    0.37058465903065185
+   ]
+  },
+  {
+   "episode": 16,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 55.12,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -12.504,
+    1.812,
+    0.572
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -63.078,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.5709163170269336,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 172,
+   "passed_target_ticks": 242,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 47,
+   "near_fails": {
+    "along": 0,
+    "lane": 47,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3369977897132611,
+    0.3935983497660271
+   ]
+  },
+  {
+   "episode": 17,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 60.98,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.493,
+    0.862,
+    -0.042
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 47.067,
+   "steps": 75,
+   "success_tick": null,
+   "min_dist": 1.3877103789615828,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 18,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.304155394733624,
+    0.37715817284629755
+   ]
+  },
+  {
+   "episode": 18,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.79,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -23.57,
+    -1.118,
+    0.966
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -235.16,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5276363162974982,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 221,
+   "passed_target_ticks": 239,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 29,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 29
+   },
+   "median_std": [
+    0.3341702914205451,
+    0.38635886200800956
+   ]
+  },
+  {
+   "episode": 19,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.4,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -36.354,
+    1.072,
+    1.412
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -273.285,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.907109538764238,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 236,
+   "passed_target_ticks": 247,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.3251217733322498,
+    0.36878557562370445
+   ]
+  },
+  {
+   "episode": 20,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 52.92,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -11.979,
+    1.808,
+    0.521
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -49.848,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.5538128379178686,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 168,
+   "passed_target_ticks": 242,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 51,
+   "near_fails": {
+    "along": 0,
+    "lane": 51,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3367100912483053,
+    0.39334358313269185
+   ]
+  },
+  {
+   "episode": 21,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.43,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.494,
+    0.814,
+    -0.047
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 7.963,
+   "steps": 67,
+   "success_tick": null,
+   "min_dist": 1.4654958145776347,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 25,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3033492859451442,
+    0.34802404775708284
+   ]
+  },
+  {
+   "episode": 22,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 48.77,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -4.891,
+    -0.852,
+    1.553
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 473.427,
+   "steps": 77,
+   "success_tick": 77,
+   "min_dist": 0.5076543232198463,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 20,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 32,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.321907308936687,
+    0.376216298979168
+   ]
+  },
+  {
+   "episode": 23,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 46.5,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -36.625,
+    -0.52,
+    1.298
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -250.791,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.3550731016001571,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 240,
+   "passed_target_ticks": 250,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.32315321575926936,
+    0.3676407320015995
+   ]
+  },
+  {
+   "episode": 24,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.45,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -17.239,
+    -1.915,
+    0.877
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -121.768,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.7742357632869163,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 192,
+   "passed_target_ticks": 243,
+   "longest_hold": 4,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 21
+   },
+   "median_std": [
+    0.33756100745315376,
+    0.3937342198748143
+   ]
+  },
+  {
+   "episode": 25,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 46.26,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.486,
+    -1.132,
+    0.026
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 18.366,
+   "steps": 69,
+   "success_tick": null,
+   "min_dist": 0.7699937744669801,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 23,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3070425057141244,
+    0.3473137159721835
+   ]
+  },
+  {
+   "episode": 26,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 51.89,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -22.49,
+    -1.114,
+    0.885
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -194.268,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5154081666726134,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 214,
+   "passed_target_ticks": 232,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 28,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 28
+   },
+   "median_std": [
+    0.3344123241846969,
+    0.3864651887850263
+   ]
+  },
+  {
+   "episode": 27,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.34,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -40.301,
+    -0.562,
+    1.478
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -268.939,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.3479476660998165,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 232,
+   "passed_target_ticks": 241,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 16,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 16
+   },
+   "median_std": [
+    0.3232310219190272,
+    0.37021395457214556
+   ]
+  },
+  {
+   "episode": 28,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 52.56,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -3.087,
+    -1.781,
+    1.457
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 521.071,
+   "steps": 92,
+   "success_tick": 92,
+   "min_dist": 1.7559254980079686,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 43,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 23,
+   "near_fails": {
+    "along": 0,
+    "lane": 7,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32977095738861095,
+    0.40710406200564286
+   ]
+  },
+  {
+   "episode": 29,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.55,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.506,
+    -1.113,
+    -0.313
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 52.903,
+   "steps": 77,
+   "success_tick": null,
+   "min_dist": 0.6100577246201387,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 17,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.30635058761712514,
+    0.37810510914443257
+   ]
+  },
+  {
+   "episode": 30,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 64.62,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.722,
+    -1.128,
+    1.166
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -215.826,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.516018866807936,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 203,
+   "passed_target_ticks": 216,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 22,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 22
+   },
+   "median_std": [
+    0.3340243262525134,
+    0.3926002792997507
+   ]
+  },
+  {
+   "episode": 31,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.81,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -38.399,
+    -0.54,
+    1.386
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -257.429,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.3045318054186879,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 235,
+   "passed_target_ticks": 245,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.3231269056763221,
+    0.3690050132580125
+   ]
+  },
+  {
+   "episode": 32,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 58.98,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -17.101,
+    -1.915,
+    0.875
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -120.33,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.7710616745691068,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 192,
+   "passed_target_ticks": 243,
+   "longest_hold": 4,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 32,
+   "near_fails": {
+    "along": 0,
+    "lane": 15,
+    "heading": 0,
+    "speed": 21
+   },
+   "median_std": [
+    0.33746667754853443,
+    0.39357604103064686
+   ]
+  },
+  {
+   "episode": 33,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 50.41,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.479,
+    0.833,
+    1.942
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 26.029,
+   "steps": 70,
+   "success_tick": null,
+   "min_dist": 1.2936612962765015,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 21,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3042603264000001,
+    0.35478373520999934
+   ]
+  },
+  {
+   "episode": 34,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 50.4,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -21.921,
+    0.858,
+    0.83
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -209.811,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4487937414230745,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 219,
+   "passed_target_ticks": 238,
+   "longest_hold": 3,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 30,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.3339945205775,
+    0.3879512819367839
+   ]
+  },
+  {
+   "episode": 35,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 60.77,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -39.526,
+    1.026,
+    1.475
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -298.949,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.8981724398922946,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 230,
+   "passed_target_ticks": 240,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32521480561985366,
+    0.3716060151077825
+   ]
+  },
+  {
+   "episode": 36,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 43.33,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -2.096,
+    -1.75,
+    1.339
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 466.038,
+   "steps": 86,
+   "success_tick": 86,
+   "min_dist": 1.7364095662290715,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 41,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 22,
+   "near_fails": {
+    "along": 0,
+    "lane": 7,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.329044509307371,
+    0.39868720488486176
+   ]
+  },
+  {
+   "episode": 37,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 47.87,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -31.21,
+    2.394,
+    1.241
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -274.426,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.017917967174189,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 252,
+   "passed_target_ticks": 161,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 24,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.3094923950027178,
+    0.360014220456236
+   ]
+  },
+  {
+   "episode": 38,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.29,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -4.511,
+    -0.83,
+    1.545
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 444.84,
+   "steps": 77,
+   "success_tick": 77,
+   "min_dist": 0.5216290426554052,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 19,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 26
+   },
+   "median_std": [
+    0.32254568426612196,
+    0.3777818890705724
+   ]
+  },
+  {
+   "episode": 39,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.6,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -39.61,
+    1.029,
+    1.565
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -292.076,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9007911798888277,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 230,
+   "passed_target_ticks": 240,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32505945869153596,
+    0.37123821491670334
+   ]
+  },
+  {
+   "episode": 40,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 61.87,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -4.173,
+    0.386,
+    1.531
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 561.684,
+   "steps": 111,
+   "success_tick": 111,
+   "min_dist": 1.163070315631947,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 50,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 28,
+   "near_fails": {
+    "along": 0,
+    "lane": 1,
+    "heading": 0,
+    "speed": 23
+   },
+   "median_std": [
+    0.3305356879941531,
+    0.4094184786525686
+   ]
+  },
+  {
+   "episode": 41,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.81,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.499,
+    0.841,
+    -0.187
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 34.019,
+   "steps": 73,
+   "success_tick": null,
+   "min_dist": 1.3225447407014892,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 20,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3044898060505114,
+    0.3646037853556084
+   ]
+  },
+  {
+   "episode": 42,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 60.76,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.237,
+    -1.12,
+    1.008
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -254.609,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5179421423279724,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 218,
+   "passed_target_ticks": 233,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 25,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 25
+   },
+   "median_std": [
+    0.33405980383918976,
+    0.3881060175238669
+   ]
+  },
+  {
+   "episode": 43,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 63.72,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -39.565,
+    1.001,
+    1.611
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -300.982,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.902219316271523,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 226,
+   "passed_target_ticks": 236,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.32459813494439116,
+    0.3751623503559764
+   ]
+  },
+  {
+   "episode": 44,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.62,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -3.501,
+    -1.789,
+    1.461
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 530.733,
+   "steps": 96,
+   "success_tick": 96,
+   "min_dist": 1.7479395986661053,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 44,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 6,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.33026581065073446,
+    0.40961291562427093
+   ]
+  },
+  {
+   "episode": 45,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 62.24,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.521,
+    0.859,
+    -0.288
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 43.796,
+   "steps": 72,
+   "success_tick": null,
+   "min_dist": 1.3697638259354747,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 17,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.30452843252806827,
+    0.37333896345804285
+   ]
+  },
+  {
+   "episode": 46,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 52.18,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -22.569,
+    0.855,
+    0.874
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -204.647,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4496120572168512,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 216,
+   "passed_target_ticks": 233,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 28,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 28
+   },
+   "median_std": [
+    0.3341708490998394,
+    0.3890488947711973
+   ]
+  },
+  {
+   "episode": 47,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 45.67,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -32.309,
+    1.124,
+    1.2
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -240.987,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9130176588222119,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 241,
+   "passed_target_ticks": 253,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.32491233684674525,
+    0.36510786646424287
+   ]
+  },
+  {
+   "episode": 48,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 63.1,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    24.492,
+    -0.368,
+    -0.171
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 110.544,
+   "steps": 58,
+   "success_tick": null,
+   "min_dist": 24.4942737433911,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 0,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 0
+   },
+   "median_std": [
+    0.3380916716447479,
+    0.4405623013481621
+   ]
+  },
+  {
+   "episode": 49,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.06,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -33.887,
+    2.366,
+    1.388
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -286.293,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.124463992041176,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 244,
+   "passed_target_ticks": 171,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 23,
+   "near_fails": {
+    "along": 0,
+    "lane": 23,
+    "heading": 0,
+    "speed": 23
+   },
+   "median_std": [
+    0.309507577746775,
+    0.36234818436268934
+   ]
+  },
+  {
+   "episode": 50,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.53,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.511,
+    -1.125,
+    1.089
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -210.376,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5199598257642146,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 208,
+   "passed_target_ticks": 222,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.33440911480825364,
+    0.3883989371280594
+   ]
+  },
+  {
+   "episode": 51,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.55,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -34.33,
+    1.098,
+    1.307
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -257.441,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9112636801495246,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 239,
+   "passed_target_ticks": 250,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.32496174406424877,
+    0.3670704718930867
+   ]
+  },
+  {
+   "episode": 52,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.29,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -12.303,
+    1.811,
+    0.552
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -60.452,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.5601518738817335,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 171,
+   "passed_target_ticks": 243,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 49,
+   "near_fails": {
+    "along": 0,
+    "lane": 49,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3369683439850306,
+    0.39348086644574864
+   ]
+  },
+  {
+   "episode": 53,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 57.92,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.511,
+    0.846,
+    -0.197
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 31.464,
+   "steps": 69,
+   "success_tick": null,
+   "min_dist": 1.37001208679186,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 19,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.30347168301812244,
+    0.36056176317937905
+   ]
+  },
+  {
+   "episode": 54,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.19,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -23.339,
+    -1.118,
+    0.95
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -232.793,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.509164966798878,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 221,
+   "passed_target_ticks": 239,
+   "longest_hold": 1,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 29,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 28
+   },
+   "median_std": [
+    0.3341761872272361,
+    0.3861409087959754
+   ]
+  },
+  {
+   "episode": 55,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.53,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -34.319,
+    1.098,
+    1.307
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -257.359,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9124282189056516,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 239,
+   "passed_target_ticks": 250,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.324961569742344,
+    0.36706386447526623
+   ]
+  },
+  {
+   "episode": 56,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 62.02,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -4.168,
+    0.388,
+    1.542
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 562.875,
+   "steps": 111,
+   "success_tick": 111,
+   "min_dist": 1.16259762311285,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 50,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 28,
+   "near_fails": {
+    "along": 0,
+    "lane": 1,
+    "heading": 0,
+    "speed": 23
+   },
+   "median_std": [
+    0.3305060189236128,
+    0.4096547946223503
+   ]
+  },
+  {
+   "episode": 57,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 45.02,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -29.751,
+    2.409,
+    1.158
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -249.391,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.229814250064556,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 250,
+   "passed_target_ticks": 155,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 24,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.30936212987133604,
+    0.3593032721521233
+   ]
+  },
+  {
+   "episode": 58,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.25,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -4.186,
+    1.136,
+    1.591
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 443.352,
+   "steps": 73,
+   "success_tick": 73,
+   "min_dist": 1.4340077546877146,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 18,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 30,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 25
+   },
+   "median_std": [
+    0.32132289997535496,
+    0.37712449874204546
+   ]
+  },
+  {
+   "episode": 59,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 51.08,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -39.082,
+    -0.548,
+    1.419
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -261.541,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.26996569848766316,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 234,
+   "passed_target_ticks": 243,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.32315641259834926,
+    0.3694635624599282
+   ]
+  },
+  {
+   "episode": 60,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 60.51,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -13.35,
+    1.824,
+    0.596
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -91.683,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.6131293529860833,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 178,
+   "passed_target_ticks": 241,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 41,
+   "near_fails": {
+    "along": 0,
+    "lane": 41,
+    "heading": 0,
+    "speed": 21
+   },
+   "median_std": [
+    0.33690449975810544,
+    0.39447114869157796
+   ]
+  },
+  {
+   "episode": 61,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 51.61,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -33.139,
+    2.374,
+    1.348
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -298.92,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.10933582940673,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 252,
+   "passed_target_ticks": 169,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 23,
+   "near_fails": {
+    "along": 0,
+    "lane": 23,
+    "heading": 0,
+    "speed": 23
+   },
+   "median_std": [
+    0.30942518085048887,
+    0.3609209321129403
+   ]
+  },
+  {
+   "episode": 62,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 50.09,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -21.803,
+    0.859,
+    0.824
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -216.681,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4421684841721831,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 222,
+   "passed_target_ticks": 241,
+   "longest_hold": 3,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 28
+   },
+   "median_std": [
+    0.33404723983276563,
+    0.38760636052325304
+   ]
+  },
+  {
+   "episode": 63,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.46,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -34.286,
+    1.099,
+    1.308
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -233.487,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.91289272732995,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 231,
+   "passed_target_ticks": 242,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.3249671868688416,
+    0.3678343204552521
+   ]
+  },
+  {
+   "episode": 64,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.37,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -2.039,
+    -1.752,
+    1.348
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 472.054,
+   "steps": 83,
+   "success_tick": 83,
+   "min_dist": 1.7381469385733217,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 41,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 21,
+   "near_fails": {
+    "along": 0,
+    "lane": 7,
+    "heading": 0,
+    "speed": 16
+   },
+   "median_std": [
+    0.3282011130878323,
+    0.3954536315136693
+   ]
+  },
+  {
+   "episode": 65,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.77,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.499,
+    0.843,
+    -0.096
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 28.495,
+   "steps": 70,
+   "success_tick": null,
+   "min_dist": 1.4013791643223545,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 20,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.302870304679354,
+    0.35878023859384467
+   ]
+  },
+  {
+   "episode": 66,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 46.66,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -4.785,
+    1.109,
+    1.563
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 455.706,
+   "steps": 79,
+   "success_tick": 79,
+   "min_dist": 1.4435336222604838,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 20,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 32,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.3220270975392435,
+    0.3778443128906827
+   ]
+  },
+  {
+   "episode": 67,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 47.33,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -37.071,
+    -0.525,
+    1.321
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -248.124,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.3289743261507252,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 237,
+   "passed_target_ticks": 247,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32307933741512035,
+    0.36799111385781463
+   ]
+  },
+  {
+   "episode": 68,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 48.51,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -11.012,
+    1.802,
+    0.426
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -48.211,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.4523162291054255,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 160,
+   "passed_target_ticks": 253,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 69,
+   "near_fails": {
+    "along": 0,
+    "lane": 69,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.33649018136371955,
+    0.3922960932104219
+   ]
+  },
+  {
+   "episode": 69,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 43.82,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.456,
+    0.815,
+    1.573
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 12.512,
+   "steps": 67,
+   "success_tick": null,
+   "min_dist": 1.200421084095841,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 24,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.30457392016364354,
+    0.3488732150857653
+   ]
+  },
+  {
+   "episode": 70,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.65,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.547,
+    -1.126,
+    1.086
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -210.583,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5370355392620176,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 208,
+   "passed_target_ticks": 222,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.33440805837322674,
+    0.3885062466371352
+   ]
+  },
+  {
+   "episode": 71,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.36,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -40.308,
+    -0.562,
+    1.477
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -276.691,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.2849129809675001,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 234,
+   "passed_target_ticks": 243,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.3233777470549911,
+    0.3700621022697223
+   ]
+  },
+  {
+   "episode": 72,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 45.92,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -1.702,
+    0.565,
+    1.505
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 486.875,
+   "steps": 94,
+   "success_tick": 94,
+   "min_dist": 0.9990137513487938,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 47,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 23,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.32756570495712967,
+    0.39511949705880123
+   ]
+  },
+  {
+   "episode": 73,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 58.71,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.486,
+    0.851,
+    -0.166
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 32.871,
+   "steps": 70,
+   "success_tick": null,
+   "min_dist": 1.3672647957946387,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 19,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.3037594298557991,
+    0.3624790111972213
+   ]
+  },
+  {
+   "episode": 74,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 61.36,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.061,
+    -1.135,
+    1.019
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -255.748,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5154532535253152,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 217,
+   "passed_target_ticks": 233,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 26,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 26
+   },
+   "median_std": [
+    0.33391404359044585,
+    0.3883818865468126
+   ]
+  },
+  {
+   "episode": 75,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 54.07,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -40.691,
+    -0.566,
+    1.496
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -279.143,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.24274622409894742,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 233,
+   "passed_target_ticks": 243,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 17,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.32338354882350473,
+    0.3702977835892998
+   ]
+  },
+  {
+   "episode": 76,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 48.59,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    24.428,
+    -0.367,
+    -1.335
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 82.443,
+   "steps": 44,
+   "success_tick": null,
+   "min_dist": 24.430622182346948,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 0,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 0
+   },
+   "median_std": [
+    0.33453868014221744,
+    0.42738199098024227
+   ]
+  },
+  {
+   "episode": 77,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.18,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -33.952,
+    2.365,
+    1.391
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -297.531,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.038020584993954,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 248,
+   "passed_target_ticks": 171,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 22,
+   "near_fails": {
+    "along": 0,
+    "lane": 22,
+    "heading": 0,
+    "speed": 22
+   },
+   "median_std": [
+    0.3096364091086401,
+    0.3619614234888083
+   ]
+  },
+  {
+   "episode": 78,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 62.95,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.081,
+    0.831,
+    1.097
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -238.541,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4610155665122102,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 211,
+   "passed_target_ticks": 225,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 24,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 24
+   },
+   "median_std": [
+    0.33339222131777513,
+    0.39384159099026705
+   ]
+  },
+  {
+   "episode": 79,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 52.09,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -35.663,
+    1.081,
+    1.377
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -267.046,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.8909047210790932,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 237,
+   "passed_target_ticks": 248,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 14,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.32498928829808793,
+    0.3682901748323657
+   ]
+  },
+  {
+   "episode": 80,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 58.92,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -3.658,
+    0.419,
+    1.56
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 551.605,
+   "steps": 107,
+   "success_tick": 107,
+   "min_dist": 1.1203260455682633,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 49,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 27,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 22
+   },
+   "median_std": [
+    0.3298835046029354,
+    0.40614754831455835
+   ]
+  },
+  {
+   "episode": 81,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 52.02,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.517,
+    0.828,
+    -0.26
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 17.158,
+   "steps": 66,
+   "success_tick": null,
+   "min_dist": 1.3618080676731297,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 21,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.30275212116112327,
+    0.3499996559182131
+   ]
+  },
+  {
+   "episode": 82,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.14,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -25.342,
+    -1.123,
+    1.087
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -221.678,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5119585457145058,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 211,
+   "passed_target_ticks": 226,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 25,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 25
+   },
+   "median_std": [
+    0.33432006934624864,
+    0.3882154550221289
+   ]
+  },
+  {
+   "episode": 83,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 62.04,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -43.349,
+    -0.627,
+    1.572
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -289.853,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.30783829456484707,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 223,
+   "passed_target_ticks": 231,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 15,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 15
+   },
+   "median_std": [
+    0.32293118936498866,
+    0.3742345930434578
+   ]
+  },
+  {
+   "episode": 84,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 45.84,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -10.482,
+    1.801,
+    0.38
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -28.253,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.4489577992934195,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 153,
+   "passed_target_ticks": 249,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 73,
+   "near_fails": {
+    "along": 0,
+    "lane": 73,
+    "heading": 0,
+    "speed": 17
+   },
+   "median_std": [
+    0.3363939646081211,
+    0.3921525030524921
+   ]
+  },
+  {
+   "episode": 85,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 63.16,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.482,
+    -1.094,
+    0.223
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 64.754,
+   "steps": 80,
+   "success_tick": null,
+   "min_dist": 0.6109824485850729,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 16,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.3069912141925346,
+    0.38825861764788483
+   ]
+  },
+  {
+   "episode": 86,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 55.33,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -23.731,
+    0.849,
+    0.96
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -233.471,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4402486947149704,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 219,
+   "passed_target_ticks": 237,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 29,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 29
+   },
+   "median_std": [
+    0.33403686678044386,
+    0.38933313495818
+   ]
+  },
+  {
+   "episode": 87,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.42,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -34.264,
+    1.099,
+    1.307
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -233.256,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9103783240230843,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 231,
+   "passed_target_ticks": 242,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.32496674137052917,
+    0.36782149477629955
+   ]
+  },
+  {
+   "episode": 88,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 58.25,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -13.298,
+    1.819,
+    0.643
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -72.472,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.6123439463935383,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 175,
+   "passed_target_ticks": 238,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 41,
+   "near_fails": {
+    "along": 0,
+    "lane": 41,
+    "heading": 0,
+    "speed": 21
+   },
+   "median_std": [
+    0.33713531109877226,
+    0.3940034474081231
+   ]
+  },
+  {
+   "episode": 89,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 61.99,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.502,
+    0.873,
+    -0.092
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 61.907,
+   "steps": 79,
+   "success_tick": null,
+   "min_dist": 1.3653166519376911,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 16,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 19,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 19
+   },
+   "median_std": [
+    0.30589782092329315,
+    0.38855298605542604
+   ]
+  },
+  {
+   "episode": 90,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 47.69,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -20.972,
+    0.864,
+    0.77
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -193.707,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.4328562338233537,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 218,
+   "passed_target_ticks": 238,
+   "longest_hold": 4,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.3341805095213355,
+    0.3875223317905603
+   ]
+  },
+  {
+   "episode": 91,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 56.16,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -37.818,
+    1.054,
+    1.491
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -253.252,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.8952157340115714,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 225,
+   "passed_target_ticks": 235,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.3250677886864122,
+    0.3706651234885012
+   ]
+  },
+  {
+   "episode": 92,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.57,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -11.233,
+    1.803,
+    0.448
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -52.163,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 2.4677975000524177,
+   "in_region_ever": false,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 162,
+   "passed_target_ticks": 252,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 67,
+   "near_fails": {
+    "along": 0,
+    "lane": 67,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.33652421877119076,
+    0.39246642628617195
+   ]
+  },
+  {
+   "episode": 93,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 49.12,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -10.493,
+    -1.137,
+    -0.056
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "crash_vehicle",
+   "reward": 24.899,
+   "steps": 71,
+   "success_tick": null,
+   "min_dist": 0.7010752353659433,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 22,
+   "passed_target_ticks": 0,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": "target",
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3070567809503588,
+    0.35036590678791113
+   ]
+  },
+  {
+   "episode": 94,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.86,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -4.513,
+    1.122,
+    1.563
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 444.925,
+   "steps": 77,
+   "success_tick": 77,
+   "min_dist": 1.4463570978161648,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 19,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 31,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 26
+   },
+   "median_std": [
+    0.3216646060166747,
+    0.37730400877190734
+   ]
+  },
+  {
+   "episode": 95,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 59.77,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -39.678,
+    1.026,
+    1.56
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -292.532,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9136531381321504,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 230,
+   "passed_target_ticks": 240,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 18,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 18
+   },
+   "median_std": [
+    0.3250629657674385,
+    0.3712776259159961
+   ]
+  },
+  {
+   "episode": 96,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.63,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "FRONT",
+   "error": null,
+   "final_errors": [
+    -2.063,
+    -1.753,
+    1.345
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "success",
+   "reward": 473.821,
+   "steps": 83,
+   "success_tick": 83,
+   "min_dist": 1.7402535612755297,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 0,
+   "passed_target_ticks": 41,
+   "longest_hold": 5,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 21,
+   "near_fails": {
+    "along": 0,
+    "lane": 7,
+    "heading": 0,
+    "speed": 16
+   },
+   "median_std": [
+    0.3283595277749078,
+    0.39476770183455756
+   ]
+  },
+  {
+   "episode": 97,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 64.22,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "BACK",
+   "error": null,
+   "final_errors": [
+    -37.274,
+    2.3,
+    1.598
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -343.74,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 3.0787441726085087,
+   "in_region_ever": false,
+   "goal_lane_ever": false,
+   "overshoot_ticks": 241,
+   "passed_target_ticks": 185,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 22,
+   "near_fails": {
+    "along": 0,
+    "lane": 22,
+    "heading": 0,
+    "speed": 22
+   },
+   "median_std": [
+    0.30929551522460574,
+    0.3694804431074511
+   ]
+  },
+  {
+   "episode": 98,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 53.59,
+   "same_lane": false,
+   "target_lane_change": false,
+   "goal_type": "LEFT",
+   "error": null,
+   "final_errors": [
+    -23.137,
+    -1.117,
+    0.93
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -197.996,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 0.5137765775022823,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 213,
+   "passed_target_ticks": 230,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 27,
+   "near_fails": {
+    "along": 0,
+    "lane": 0,
+    "heading": 0,
+    "speed": 27
+   },
+   "median_std": [
+    0.3343900602420005,
+    0.38694589643875227
+   ]
+  },
+  {
+   "episode": 99,
+   "map_seed": 200000,
+   "gap_m": 35.0,
+   "target_kmh": 44.08,
+   "same_lane": true,
+   "target_lane_change": false,
+   "goal_type": "RIGHT",
+   "error": null,
+   "final_errors": [
+    -31.487,
+    1.134,
+    1.156
+   ],
+   "frame_invalid_ticks": 0,
+   "invalid_reason": null,
+   "outcome": "timeout",
+   "reward": -233.773,
+   "steps": 300,
+   "success_tick": null,
+   "min_dist": 1.9048821902691082,
+   "in_region_ever": true,
+   "goal_lane_ever": true,
+   "overshoot_ticks": 242,
+   "passed_target_ticks": 254,
+   "longest_hold": 0,
+   "passed_blocker": null,
+   "crash_with": null,
+   "near_ticks": 20,
+   "near_fails": {
+    "along": 0,
+    "lane": 13,
+    "heading": 0,
+    "speed": 20
+   },
+   "median_std": [
+    0.3248896016038034,
+    0.3642865932021341
+   ]
+  }
+ ],
+ "wall_s": 90.6
+}

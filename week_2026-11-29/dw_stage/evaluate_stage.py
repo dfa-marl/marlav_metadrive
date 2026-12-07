@@ -4,6 +4,11 @@ seeded with the map seed). Each episode also records hold-check diagnostics on n
 
 Sets (training uses map seeds 0-4999): validation = map seeds 200000+, test = 100000+, one episode per map.
 
+Runs with a run_config.json sidecar are rebuilt from it. Episode manifests are keyed by what defines a scenario
+(stage, set, goal, geometry, target lane), NOT by observation or success preset, so those ablations replay identical
+physical episodes. With --goal random the goals are balanced (episode index mod 4).
+    $PY $E build --stages S2 --goal random --geometry shared
+
     PY=~/.venvs/metadrive-static-goal/bin/python; E=week_2026-11-29/dw_stage/evaluate_stage.py
     $PY $E build --stages S1,S3
     $PY $E run --set validation --runs S1_H_cap0.5_s0 --ks all
@@ -22,12 +27,17 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from stage_env import OUTCOMES, StageEnv, outcome  # noqa: E402
+from stage_env import (GOAL_CHOICES, MODE_DEFAULTS, OUTCOMES, STAGES, TARGET_LANES, StageEnv, check_modes,  # noqa: E402
+                       outcome)
+from dynamic_waypoint import GEOMETRIES, GOALS  # noqa: E402
+from run_config import read_sidecar  # noqa: E402
 
 RUNS = os.path.join(HERE, "runs")
 RESULTS = os.path.join(HERE, "results")
 SETS = {"validation": 200_000, "test": 100_000}
 SET_SIZE = 100
+SCENARIO_KEYS = ("dw_goal", "dw_geometry", "dw_target_lane")
+MAX_SEEDS = 1000  # num_scenarios of make_env
 
 
 def parse_run(run):
@@ -42,40 +52,97 @@ RUN_ENV_EXTRA = {}  # tag -> extra env_config used in training (filled in as new
 
 
 def env_config_of(run):
-    stage, method, _, tag = parse_run(run)
+    sidecar = read_sidecar(os.path.join(RUNS, run))
+    if sidecar is not None:
+        return dict(sidecar["env_config"])
+    stage, method, _, tag = parse_run(run)  # runs from before sidecars: the historical task
     return dict(stage=stage, method=method, **RUN_ENV_EXTRA.get(tag, {}))
 
 
 def make_env(set_name, **cfg):
-    return StageEnv(dict(start_seed=SETS[set_name], num_scenarios=1000, random_traffic=False, **cfg))
+    return StageEnv(dict(start_seed=SETS[set_name], num_scenarios=MAX_SEEDS, random_traffic=False, **cfg))
 
 
-def build(stage, set_name):
-    from stage_env import STAGES
+def scenario_modes(cfg):
+    return {k: (cfg or {}).get(k, MODE_DEFAULTS[k]) for k in SCENARIO_KEYS}
+
+
+def manifest_path(stage, set_name, cfg=None):
+    m = scenario_modes(cfg)
+    tag = ""
+    if any(m[k] != MODE_DEFAULTS[k] for k in SCENARIO_KEYS):
+        tag = f"_{m['dw_goal']}-g{m['dw_geometry']}" + ("-tmiddle" if m["dw_target_lane"] == "middle" else "")
+    return os.path.join(RESULTS, f"{stage}_{set_name}{tag}_episodes_spec.json")
+
+
+def _initial_conditions(env):
+    ego, t, wp = env.agent, env.target(), env.dw["live"]
+    xy = lambda p: [round(float(x), 4) for x in p]
+    return dict(ego_position=xy(ego.position), ego_heading=float(ego.heading_theta), ego_speed=float(ego.speed),
+                target_position=xy(t.position), target_speed=float(t.speed), goal_position=xy(wp.position),
+                goal_lane=list(wp.lane_index))
+
+
+def build(stage, set_name, modes=None, force=False):
+    modes = scenario_modes(modes)
+    historical = all(modes[k] == MODE_DEFAULTS[k] for k in SCENARIO_KEYS)
+    check_modes(dict(modes, stage=stage))
+    path = manifest_path(stage, set_name, modes)
+    if not historical and os.path.exists(path) and not force:
+        raise FileExistsError(f"{path} exists; --force to rebuild it")
     dens = STAGES[stage].get("densities", (0.0,))
     specs, seed = [], SETS[set_name]
+    goals = {g: dict(accepted=0, maps_tried=0, rejections={}) for g in GOALS}
     while len(specs) < SET_SIZE:
+        if seed >= SETS[set_name] + MAX_SEEDS:
+            raise RuntimeError(f"only {len(specs)} feasible episodes in {MAX_SEEDS} map seeds: {goals}")
+        n = len(specs)
+        if modes["dw_goal"] == "random":  # balanced goals; density cycles once per four goals
+            goal, density = GOALS[n % len(GOALS)], dens[(n // len(GOALS)) % len(dens)]
+        else:
+            goal, density = modes["dw_goal"], dens[n % len(dens)]
         rng = np.random.default_rng(seed)
-        env = make_env(set_name, stage=stage)
+        env = make_env(set_name, stage=stage, **({} if historical else modes))
+        stats = goals[goal]
+        stats["maps_tried"] += 1
         try:
-            for spec in env.propose_dw(rng, seed, dens[len(specs) % len(dens)]):
+            for spec in env.propose_dw(rng, seed, density, goal=goal):
                 env.reset_to_spec(spec)
-                if env.episode_ok():
-                    specs.append(dict(spec, episode=len(specs)))
+                problem = env.episode_problem()
+                if problem is None:
+                    extra = {} if historical else dict(initial=_initial_conditions(env))
+                    specs.append(dict(spec, episode=n, **extra))
+                    stats["accepted"] += 1
                     break
+                env._rejections[problem] += 1
+            for k, v in env._rejections.items():
+                stats["rejections"][k] = stats["rejections"].get(k, 0) + v
         finally:
             env.close()
         seed += 1
     os.makedirs(RESULTS, exist_ok=True)
-    with open(os.path.join(RESULTS, f"{stage}_{set_name}_episodes_spec.json"), "w") as f:
+    with open(path, "w") as f:
         json.dump(specs, f, indent=1)
+    if not historical:
+        with open(path.replace("_episodes_spec.json", "_episodes_meta.json"), "w") as f:
+            json.dump(dict(stage=stage, set=set_name, modes=modes, episodes=len(specs), goals=goals), f, indent=1)
     same = sum(s["target"]["lane"] == s["target"]["ego_lane"] for s in specs)
-    print(stage, set_name, len(specs), "episodes, target in ego lane:", same, flush=True)
+    print(stage, set_name, len(specs), "episodes, target in ego lane:", same, "->", os.path.basename(path), flush=True)
+    if not historical:
+        print("  per goal:", goals, flush=True)
 
 
-def load_specs(stage, set_name):
-    with open(os.path.join(RESULTS, f"{stage}_{set_name}_episodes_spec.json")) as f:
+def load_specs(stage, set_name, cfg=None):
+    with open(manifest_path(stage, set_name, cfg)) as f:
         return json.load(f)
+
+
+def check_specs(specs, cfg):
+    """A manifest that does not match the run's goal is a configuration error, not an episode failure."""
+    goal = cfg.get("dw_goal", "BACK")
+    bad = sorted({s.get("goal_type", "BACK") for s in specs} - (set(GOALS) if goal == "random" else {goal}))
+    if bad or (goal != "BACK" and any("goal_type" not in s for s in specs)):
+        raise ValueError(f"episode manifest goals {bad} do not match dw_goal={goal}")
 
 
 def trial(run):
@@ -100,6 +167,7 @@ def checkpoints(run):
 def load_policy(ckpt):
     import capped_std_model  # noqa: F401
     import fixed_std_model  # noqa: F401
+    import shared_model  # noqa: F401
     from ray.rllib.policy.policy import Policy
     return Policy.from_checkpoint(os.path.join(ckpt, "policies", "default_policy"))
 
@@ -116,13 +184,13 @@ def run_episode(act, spec, set_name, env_cfg, frames=None, snapshot=None):
     import torch
     torch.manual_seed(spec["map_seed"])
     np.random.seed(spec["map_seed"])
-    env = make_env(set_name, **env_cfg)
     near, fails, longest, lane_ever, std = 0, dict(along=0, lane=0, heading=0, speed=0), 0, False, []
+    env, errors, total, info, end_dist, failure = None, None, 0.0, {}, {}, None
     try:
+        env = make_env(set_name, **env_cfg)
         obs, info = env.reset_to_spec(spec)
         if frames is not None:
             frames.append(snapshot(env, None))
-        total = 0.0
         while True:
             action, dist = act(obs)
             obs, r, term, trunc, info = env.step(action)
@@ -139,6 +207,8 @@ def run_episode(act, spec, set_name, env_cfg, frames=None, snapshot=None):
                     for k, ok in ck.items():
                         fails[k] += int(not ok)
             longest = max(longest, env.dw["hold"])
+            e = env.goal_errors(env.agent)
+            errors = errors if e is None else [round(float(x), 3) for x in e]  # last tick with a valid goal
             if frames is not None:
                 frames.append(snapshot(env, info if (term or trunc) else None))
             if term or trunc:
@@ -151,18 +221,25 @@ def run_episode(act, spec, set_name, env_cfg, frames=None, snapshot=None):
                                 blocker=float(np.linalg.norm(np.asarray(bl.position) - ego_p)) if bl is not None else None,
                                 traffic=float(min(rest)) if rest else None)
                 break
+    except Exception as e:  # counted as an outcome: a failed episode stays in the denominator
+        failure = f"{type(e).__name__}: {e}"
+        print("RUNTIME ERROR in episode", spec["episode"], failure, flush=True)
     finally:
-        env.close()
+        if env is not None:
+            env.close()
     t = spec["target"]
     row = dict(episode=spec["episode"], map_seed=spec["map_seed"], gap_m=t["gap_m"], target_kmh=t["speed_kmh"],
                same_lane=t["lane"] == t["ego_lane"], target_lane_change=t["change_at_tick"] is not None,
-               outcome=outcome(info), reward=round(float(total), 3), steps=int(info["wp_tick"]),
-               success_tick=info["wp_success_tick"], min_dist=info["wp_min_dist"],
-               in_region_ever=bool(info["wp_in_region_ever"]), goal_lane_ever=bool(lane_ever),
-               overshoot_ticks=int(info["wp_overshoot_ticks"]), passed_target_ticks=int(info["wp_passed_target_ticks"]),
+               goal_type=spec.get("goal_type", "BACK"), error=failure, final_errors=errors,
+               frame_invalid_ticks=info.get("frame_invalid_ticks"), invalid_reason=info.get("goal_invalid_reason"),
+               outcome="runtime_error" if failure else outcome(info), reward=round(float(total), 3),
+               steps=int(info.get("wp_tick", 0)), success_tick=info.get("wp_success_tick"),
+               min_dist=info.get("wp_min_dist"), in_region_ever=bool(info.get("wp_in_region_ever")),
+               goal_lane_ever=bool(lane_ever), overshoot_ticks=int(info.get("wp_overshoot_ticks", 0)),
+               passed_target_ticks=int(info.get("wp_passed_target_ticks", 0)),
                longest_hold=int(longest), passed_blocker=info.get("passed_blocker"),
                crash_with=(min((k for k, v in end_dist.items() if v is not None), key=lambda k: end_dist[k])
-                           if outcome(info) == "crash_vehicle" else None), near_ticks=near, near_fails=fails,
+                           if outcome(info) == "crash_vehicle" and end_dist else None), near_ticks=near, near_fails=fails,
                median_std=[float(x) for x in np.median(np.asarray(std), axis=0)] if std else None)
     return row
 
@@ -189,6 +266,19 @@ def summarize(rows):
     out["median_std_steer_throttle"] = [round(float(x), 3) for x in np.median(np.asarray(stds), axis=0)] if stds else None
     ok = [r for r in rows if r["outcome"] == "success"]
     out["mean_success_time_s"] = round(float(np.mean([r["success_tick"] * 0.1 for r in ok])), 2) if ok else None
+    out["runtime_error"] = sum(r["outcome"] == "runtime_error" for r in rows)
+    out["per_goal"] = {}
+    for g in GOALS:
+        sub = [r for r in rows if r.get("goal_type", "BACK") == g]
+        if not sub:
+            continue
+        errs = [r["final_errors"] for r in sub if r.get("final_errors")]
+        out["per_goal"][g] = dict(
+            episodes=len(sub), **{o: sum(r["outcome"] == o for r in sub) for o in (*OUTCOMES, "runtime_error")},
+            max_valid_hold_ticks=max(r["longest_hold"] for r in sub),
+            mean_longest_hold_ticks=round(float(np.mean([r["longest_hold"] for r in sub])), 2),
+            mean_abs_final_error=None if not errs else dict(zip(
+                ("along_m", "across_m", "speed_ms"), [round(float(x), 3) for x in np.mean(np.abs(errs), axis=0)])))
     return out
 
 
@@ -201,7 +291,9 @@ def run_group(task):
     cfg = dict(env_config_of(run), **(env_over or {}))
     stage = cfg["stage"]
     t0 = time.time()
-    rows = [run_episode(act, spec, set_name, cfg) for spec in load_specs(stage, set_name)]
+    specs = load_specs(stage, set_name, cfg)
+    check_specs(specs, cfg)
+    rows = [run_episode(act, spec, set_name, cfg) for spec in specs]
     s = summarize(rows)
     suffix = "".join(f"_{a}-{b}" for a, b in sorted((env_over or {}).items()))
     out = os.path.join(RESULTS, set_name, run)
@@ -214,6 +306,8 @@ def run_group(task):
           f"{s['goal_invalid']:3d} tout {s['timeout']:3d} region {s['entered_region']:3d} goal-lane "
           f"{s['reached_goal_lane']:3d} never-all {s['never_all_checks']:3d} fails {s['near_fail_share']} "
           f"std {s['median_std_steer_throttle']} crash-with {s['crash_with']} passed-blocker {s.get('passed_blocker')} "
+          f"runtime-errors {s['runtime_error']} "
+          f"per-goal {({g: str(v['success']) + '/' + str(v['episodes']) for g, v in s['per_goal'].items()})} "
           f"[{time.time() - t0:.0f}s]", flush=True)
     return task
 
@@ -265,12 +359,19 @@ if __name__ == "__main__":
     ap.add_argument("--env-over", default="", help="e.g. lane_check=centre (reporting only)")
     ap.add_argument("--tag", default="wave1")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--goal", choices=GOAL_CHOICES, default=MODE_DEFAULTS["dw_goal"], help="build only")
+    ap.add_argument("--geometry", choices=GEOMETRIES, default=MODE_DEFAULTS["dw_geometry"], help="build only")
+    ap.add_argument("--target-lane", choices=TARGET_LANES, default=MODE_DEFAULTS["dw_target_lane"], help="build only")
+    ap.add_argument("--force", action="store_true", help="build: overwrite an opt-in manifest")
     a = ap.parse_args()
     over = dict(kv.split("=") for kv in a.env_over.split(",") if kv)
+    if any(k.startswith("dw_") and k != "dw_success" for k in over):
+        ap.error("--env-over may change dw_success (reporting only) but not the goal, geometry or observation")
     if a.cmd == "build":
+        modes = dict(dw_goal=a.goal, dw_geometry=a.geometry, dw_target_lane=a.target_lane)
         for st in a.stages.split(","):
             for s in SETS:
-                build(st, s)
+                build(st, s, modes, a.force)
     elif a.cmd == "select":
         cmd_select(a.runs.split(","), a.tag)
     else:

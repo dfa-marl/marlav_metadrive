@@ -18,6 +18,7 @@
 > | `expert_policy_baseline/` | `evaluate_expert.py` | MetaDrive's built-in PPO expert as a reach baseline |
 > | `week_2026-11-15/` | `full_state_4m/train_resume_4m.py`, `dynamic_waypoint/dynamic_waypoint.py` | full-state 4M-step runs, first dynamic-waypoint demo |
 > | `week_2026-11-22/dw_rl/` | `dw_env.py`, `train_dw.py`, `evaluate_dw.py` | dynamic waypoint (10 m behind a moving target car) with PPO, reward variants |
+> | `week_2026-11-29/task_sequence/` | `relative_goal_env.py`, `sequence_wrapper.py`, `passing.py`, `train_sequence.py` | port of a highway-env task wrapper: goal = front/back/left/right/pass slot of any car, several goals chained in one episode; passing sequence back → side → pass → front, trained with PPO |
 > | `week_2026-11-29/dw_stage/` | `stage_env.py`, `train_stage.py`, `evaluate_stage.py` | step-by-step training (straight road → lane changes → curves → traffic, plus overtake), new reward |
 >
 > Setup: `bash setup.sh` (clones MetaDrive @ `fe54b03` into `upstream/`, creates the venv at

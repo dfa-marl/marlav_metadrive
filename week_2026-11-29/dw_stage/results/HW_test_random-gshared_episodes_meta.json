@@ -1,0 +1,32 @@
+{
+ "stage": "HW",
+ "set": "test",
+ "modes": {
+  "dw_goal": "random",
+  "dw_geometry": "shared",
+  "dw_target_lane": "stage"
+ },
+ "episodes": 100,
+ "goals": {
+  "FRONT": {
+   "accepted": 25,
+   "maps_tried": 25,
+   "rejections": {}
+  },
+  "BACK": {
+   "accepted": 25,
+   "maps_tried": 25,
+   "rejections": {}
+  },
+  "LEFT": {
+   "accepted": 25,
+   "maps_tried": 25,
+   "rejections": {}
+  },
+  "RIGHT": {
+   "accepted": 25,
+   "maps_tried": 25,
+   "rejections": {}
+  }
+ }
+}

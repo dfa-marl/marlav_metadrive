@@ -5,6 +5,7 @@ gym==0.23.1            # RLlib 2.2 uses the old gym API; MetaDrive's createGymWr
 gymnasium==0.29.1      # gymnasium 1.x fails to import on Python 3.10.5 (typing error)
 numpy<1.24             # ray 2.2 uses removed numpy aliases
 setuptools<70          # ray 2.2 imports pkg_resources
+pydantic<2             # ray 2.2 uses pydantic.fields.ModelField (removed in pydantic 2)
 torch                  # framework="torch" as in the official example (CPU build)
 certifi                # CA bundle for the one-time MetaDrive asset download
 imageio                # replay GIF

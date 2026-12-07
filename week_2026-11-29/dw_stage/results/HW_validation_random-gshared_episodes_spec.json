@@ -1,0 +1,7202 @@
+[
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 56.73,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 0,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 15.758317947387695,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 51.29,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 1,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.247207641601562,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.76,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 2,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.933318138122559,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 55.88,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 3,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.52220630645752,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.67,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 4,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.797208786010742,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.9,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 5,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.249984741210938,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 50.23,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 6,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.952763557434082,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.6,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 7,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.166651725769043,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.37,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 8,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.324987411499023,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.05,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 9,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.013874053955078,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 47.45,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 10,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.1805419921875,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 46.45,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 11,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.902765274047852,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 64.75,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 12,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.986093521118164,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 50.95,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 13,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.152763366699219,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 62.94,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 14,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 17.48331642150879,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 57.68,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 15,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.022205352783203,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 55.12,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 16,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 15.31109619140625,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 60.98,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 17,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.938871383666992,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.79,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 18,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.219429016113281,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.4,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "RIGHT",
+  "episode": 19,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.833318710327148,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 52.92,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 20,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.69998550415039,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.43,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 21,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.341654777526855,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 48.77,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 22,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.547208786010742,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 46.5,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "RIGHT",
+  "episode": 23,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.916653633117676,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.45,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 24,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 16.513872146606445,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 46.26,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 25,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.849987030029297,
+   "goal_position": [
+    25.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 51.89,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 26,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.413874626159668,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.34,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 27,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 14.816652297973633,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 52.56,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 28,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 14.599985122680664,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.55,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 29,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 16.541650772094727,
+   "goal_position": [
+    25.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 64.62,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 30,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.949981689453125,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.81,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 31,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 13.836097717285156,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 58.98,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 32,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 16.383316040039062,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 50.41,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 33,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.002763748168945,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 50.4,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 34,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.999985694885254,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 60.77,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "RIGHT",
+  "episode": 35,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.880538940429688,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 43.33,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 36,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.036099433898926,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 47.87,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 37,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.297208786010742,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.29,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "LEFT",
+  "episode": 38,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.302765846252441,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.6,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 39,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.555538177490234,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 61.87,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 40,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.186094284057617,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.81,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 41,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.9472074508667,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 60.76,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 42,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.877761840820312,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 63.72,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 43,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.699981689453125,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.62,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 44,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 15.17220687866211,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 62.24,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 45,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.28887176513672,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 52.18,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 46,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.494429588317871,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 45.67,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 47,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.686098098754883,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 63.1,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 48,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.527759552001953,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.06,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 49,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.738874435424805,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.53,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 50,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.536094665527344,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.55,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 51,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.763875007629395,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.29,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 52,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 15.080540657043457,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 57.92,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 53,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.0888729095459,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.19,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 54,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.052762985229492,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.53,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 55,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.758319854736328,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 62.02,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 56,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.227760314941406,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 45.02,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 57,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 12.505542755126953,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.25,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "LEFT",
+  "episode": 58,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 12.291654586791992,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 51.08,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 59,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 14.188874244689941,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 60.51,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 60,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 16.808317184448242,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 51.61,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 61,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.33609676361084,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 50.09,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "LEFT",
+  "episode": 62,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.913874626159668,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.46,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 63,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.738875389099121,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.37,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 64,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.324987411499023,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.77,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "BACK",
+  "episode": 65,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.213873863220215,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 46.66,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 66,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 12.961097717285156,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 47.33,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 67,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 13.147209167480469,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 48.51,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 68,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.47498607635498,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 43.82,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 69,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.172209739685059,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.65,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 70,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.569427490234375,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.36,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "RIGHT",
+  "episode": 71,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 14.8222074508667,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 45.92,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 72,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.755542755126953,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 58.71,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 73,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.308317184448242,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 61.36,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 74,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.0444278717041,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 54.07,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "RIGHT",
+  "episode": 75,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 15.019429206848145,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 48.59,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 76,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.497208595275879,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.18,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 77,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 14.772207260131836,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 62.95,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 78,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 17.486093521118164,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 52.09,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 79,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.469429969787598,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 58.92,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 80,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.366649627685547,
+   "goal_position": [
+    60.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 52.02,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 81,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.44998550415039,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.14,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "LEFT",
+  "episode": 82,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.42776107788086,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 62.04,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 83,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 17.23331642150879,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 45.84,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "FRONT",
+  "episode": 84,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 12.733320236206055,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 63.16,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 85,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 17.54442596435547,
+   "goal_position": [
+    25.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 55.33,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "LEFT",
+  "episode": 86,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 15.369428634643555,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.42,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 87,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 13.727764129638672,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 58.25,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "FRONT",
+  "episode": 88,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 16.180540084838867,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 61.99,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 89,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 17.21942710876465,
+   "goal_position": [
+    25.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 47.69,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 90,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.247208595275879,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 56.16,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "RIGHT",
+  "episode": 91,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 15.599984169006348,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.57,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 92,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 13.769431114196777,
+   "goal_position": [
+    60.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 49.12,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "BACK",
+  "episode": 93,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 13.644431114196777,
+   "goal_position": [
+    25.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   0
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.86,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 0
+  },
+  "goal_type": "LEFT",
+  "episode": 94,
+  "initial": {
+   "ego_position": [
+    5.0,
+    8.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 12.461098670959473,
+   "goal_position": [
+    40.0,
+    4.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    1
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 59.77,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 95,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 16.602760314941406,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 0,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.63,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "FRONT",
+  "episode": 96,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    8.0
+   ],
+   "target_speed": 12.397210121154785,
+   "goal_position": [
+    60.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>>",
+    "1S0_0_",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 2,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 64.22,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "BACK",
+  "episode": 97,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    0.0
+   ],
+   "target_speed": 17.838871002197266,
+   "goal_position": [
+    25.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   2
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 53.59,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 2
+  },
+  "goal_type": "LEFT",
+  "episode": 98,
+  "initial": {
+   "ego_position": [
+    5.0,
+    0.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 14.886096000671387,
+   "goal_position": [
+    40.0,
+    8.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    0
+   ]
+  }
+ },
+ {
+  "map_seed": 200000,
+  "blocks": "ISSSSSSSSSSSSSSSS",
+  "spawn_lane_index": [
+   ">",
+   ">>",
+   1
+  ],
+  "spawn_longitude": 5.0,
+  "destination": "16S0_0_",
+  "route": [
+   ">",
+   ">>",
+   ">>>",
+   "1S0_0_",
+   "2S0_0_",
+   "3S0_0_",
+   "4S0_0_",
+   "5S0_0_",
+   "6S0_0_",
+   "7S0_0_",
+   "8S0_0_",
+   "9S0_0_",
+   "10S0_0_",
+   "11S0_0_",
+   "12S0_0_",
+   "13S0_0_",
+   "14S0_0_",
+   "15S0_0_",
+   "16S0_0_"
+  ],
+  "route_length_m": 1108.9,
+  "traffic_density": 0.0,
+  "tolerance_m": 5.0,
+  "target": {
+   "road": [
+    ">>",
+    ">>>"
+   ],
+   "lane": 1,
+   "long": 30.0,
+   "gap_m": 35.0,
+   "speed_kmh": 44.08,
+   "change_at_tick": null,
+   "change_to": null,
+   "ego_lane": 1
+  },
+  "goal_type": "RIGHT",
+  "episode": 99,
+  "initial": {
+   "ego_position": [
+    5.0,
+    4.0
+   ],
+   "ego_heading": 0.0,
+   "ego_speed": 19.999980926513672,
+   "target_position": [
+    40.0,
+    4.0
+   ],
+   "target_speed": 12.24443244934082,
+   "goal_position": [
+    40.0,
+    0.0
+   ],
+   "goal_lane": [
+    ">>",
+    ">>>",
+    2
+   ]
+  }
+ }
+]

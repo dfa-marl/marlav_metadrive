@@ -39,7 +39,7 @@ GOAL_HALF_LENGTH = 2.5  # goal region: +-2.5 m along the waypoint lane, +- half 
 @dataclass
 class Waypoint:
     valid: bool
-    reason: str = "ok"  # ok | target_missing | target_off_lane | no_same_lane_point_behind
+    reason: str = "ok"  # ok | target_missing | target_off_lane | no_same_lane_point_behind | see goal_waypoint
     position: Optional[Tuple[float, float]] = None
     lane_index: Optional[Tuple[str, str, int]] = None
     longitudinal: Optional[float] = None  # position along lane_index's centre line
@@ -83,6 +83,115 @@ def waypoint_behind(road_network, lane, long, offset=OFFSET_M, route: Optional[L
     pos = cur.position(s_wp, 0.0)
     return Waypoint(True, "ok", (float(pos[0]), float(pos[1])), tuple(cur.index), float(s_wp),
                     float(cur.heading_theta_at(s_wp)), walked)
+
+
+# ---------------------------------------------------------------------- four target-relative goals (opt-in)
+# "legacy" geometry is the original task only (BACK, OFFSET_M behind, waypoint_behind, unchanged).
+# "shared" geometry is the HighwayEnv project's slot definition (task_wrapper, commit 4d3dc175): FRONT/BACK along the
+# target's lane, LEFT/RIGHT level with the target in the physically adjacent lane. MetaDrive lane 0 is the leftmost
+# lane and lane-local lateral is positive to the right (checked on straight and curved lanes in tests/test_geometry.py).
+GOALS = ("FRONT", "BACK", "LEFT", "RIGHT")
+GEOMETRIES = ("legacy", "shared")
+SHARED_OFFSETS_M = {"FRONT": 20.0, "BACK": 15.0}
+SIDE_STEP = {"LEFT": -1, "RIGHT": +1}
+MAX_ROADS_WALKED = 10
+LONG_TOL_M = 2.0  # MetaDrive's localisation may report a longitude slightly outside [0, length]
+JOIN_TOL_M = 1.0  # max gap between the end of a lane and the start of its successor
+
+
+def successor_lane(road_network, lane, prefer_end=None):
+    """(lane with the same index on a road starting where `lane` ends, "ok") or (None, reason).
+
+    `prefer_end` is the target's next route node. When given, only that road is accepted; without it the successor
+    must be unique."""
+    _, end, idx = lane.index
+    roads = road_network.graph.get(end, {})
+    if prefer_end is not None:
+        lanes = roads.get(prefer_end)
+        if lanes is None or idx >= len(lanes):
+            return None, "no_successor_lane_on_route"
+        return lanes[idx], "ok"
+    candidates = [lanes[idx] for lanes in roads.values() if idx < len(lanes)]
+    if not candidates:
+        return None, "no_successor_lane"
+    if len(candidates) > 1:
+        return None, "ambiguous_successor_lane"
+    return candidates[0], "ok"
+
+
+def waypoint_ahead(road_network, lane, long, offset, route: Optional[List[str]] = None) -> Waypoint:
+    """Point `offset` m ahead of (lane, long) along the same lane index, walking onto successor roads (of `route`
+    while it lasts). roads_walked_back is negative: minus the number of roads walked forward."""
+    remaining, cur, s, walked = float(offset), lane, float(long), 0
+
+    def fail(reason):
+        return Waypoint(False, reason, lane_index=tuple(lane.index), roads_walked_back=-walked)
+
+    while s + remaining > cur.length:
+        if walked >= MAX_ROADS_WALKED:
+            return fail("traversal_limit")
+        remaining -= cur.length - s
+        prefer = None
+        if route is not None and cur.index[1] in route:
+            i = route.index(cur.index[1])
+            prefer = route[i + 1] if i + 1 < len(route) else None
+        nxt, reason = successor_lane(road_network, cur, prefer)
+        if nxt is None:
+            return fail(reason)
+        if np.linalg.norm(np.asarray(cur.position(cur.length, 0.0)) - np.asarray(nxt.position(0.0, 0.0))) > JOIN_TOL_M:
+            return fail("discontinuous_successor_lane")
+        cur, s, walked = nxt, 0.0, walked + 1
+    s_wp = s + remaining
+    pos = cur.position(s_wp, 0.0)
+    return Waypoint(True, "ok", (float(pos[0]), float(pos[1])), tuple(cur.index), float(s_wp),
+                    float(cur.heading_theta_at(s_wp)), -walked)
+
+
+def waypoint_beside(road_network, lane, position, side, route: Optional[List[str]] = None) -> Waypoint:
+    """Point on the centre line of the lane physically LEFT / RIGHT of `lane` (same road, same direction), level with
+    `position` (the target)."""
+    a, b, idx = lane.index
+    lanes = road_network.graph[a][b]
+    j = idx + SIDE_STEP[side]
+    name = side.lower()
+    if not 0 <= j < len(lanes):
+        return Waypoint(False, f"no_{name}_lane", lane_index=tuple(lane.index))
+    other = lanes[j]
+    try:
+        s = float(other.local_coordinates(position)[0])
+        inside = float(np.clip(s, 0.0, other.length))
+        across = float(lane.local_coordinates(other.position(inside, 0.0))[1])
+    except ValueError:  # CircularLane: longitude undetermined
+        return Waypoint(False, "invalid_longitudinal", lane_index=tuple(lane.index))
+    if across * SIDE_STEP[side] <= 0:  # lane-local lateral is positive to the right
+        return Waypoint(False, f"{name}_lane_geometry_mismatch", lane_index=tuple(lane.index))
+    if s < 0.0:
+        return waypoint_behind(road_network, other, 0.0, -s, route)
+    if s > other.length:
+        return waypoint_ahead(road_network, other, other.length, s - other.length, route)
+    pos = other.position(s, 0.0)
+    return Waypoint(True, "ok", (float(pos[0]), float(pos[1])), tuple(other.index), s,
+                    float(other.heading_theta_at(s)), 0)
+
+
+def goal_waypoint(road_network, lane, position, goal="BACK", route: Optional[List[str]] = None,
+                  geometry="legacy") -> Waypoint:
+    """The active goal for a target at `position` on `lane`. Never substitutes another goal: an impossible request
+    returns valid=False with a reason."""
+    if goal not in GOALS or geometry not in GEOMETRIES:
+        raise ValueError(f"unknown goal {goal!r} or geometry {geometry!r}")
+    long = float(lane.local_coordinates(position)[0])
+    if geometry == "legacy":
+        if goal != "BACK":
+            raise ValueError("legacy geometry defines only the BACK goal")
+        return waypoint_behind(road_network, lane, long, OFFSET_M, route)
+    if not -LONG_TOL_M <= long <= lane.length + LONG_TOL_M:
+        return Waypoint(False, "invalid_longitudinal", lane_index=tuple(lane.index))
+    if goal == "BACK":
+        return waypoint_behind(road_network, lane, long, SHARED_OFFSETS_M["BACK"], route)
+    if goal == "FRONT":
+        return waypoint_ahead(road_network, lane, long, SHARED_OFFSETS_M["FRONT"], route)
+    return waypoint_beside(road_network, lane, position, goal, route)
 
 
 @dataclass
